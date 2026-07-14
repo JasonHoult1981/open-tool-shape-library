@@ -1,0 +1,24 @@
+name: Geometry or metadata problem
+description: Report an inaccurate outline, scale issue, or metadata error
+title: "[Correction]: "
+labels: ["correction"]
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Tool folder
+      placeholder: brands/knipex/86-03-250
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Measurements or evidence
+    validations:
+      required: true

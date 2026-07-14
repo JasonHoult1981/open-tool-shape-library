@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Manufacturer",
+  "model": "MODEL-NUMBER",
+  "name": "Tool name",
+  "units": "mm",
+  "tool_position": "closed",
+  "overall_length_mm": 100.0,
+  "overall_width_mm": 25.0,
+  "trace_method": "flatbed scanner",
+  "estimated_accuracy_mm": 0.5,
+  "recommended_clearance_mm": {
+    "3d_printing": 0.6,
+    "foam": 0.0,
+    "cnc": 0.2
+  },
+  "contributor": "GitHub username",
+  "source_license": "CC0-1.0",
+  "revision": 1,
+  "notes": ""
+}

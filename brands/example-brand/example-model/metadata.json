@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Example Brand",
+  "model": "EXAMPLE-MODEL",
+  "name": "Example Tool",
+  "units": "mm",
+  "tool_position": "closed",
+  "overall_length_mm": 100.0,
+  "overall_width_mm": 25.0,
+  "trace_method": "demonstration geometry",
+  "estimated_accuracy_mm": 0.5,
+  "recommended_clearance_mm": {
+    "3d_printing": 0.6,
+    "foam": 0.0,
+    "cnc": 0.2
+  },
+  "contributor": "repository-template",
+  "source_license": "CC0-1.0",
+  "revision": 1,
+  "notes": "Example only. Do not manufacture from this geometry."
+}

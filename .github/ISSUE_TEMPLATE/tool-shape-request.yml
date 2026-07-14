@@ -1,0 +1,35 @@
+name: Tool shape request
+description: Request an outline for a specific tool
+title: "[Request]: "
+labels: ["tool request"]
+body:
+  - type: input
+    id: manufacturer
+    attributes:
+      label: Manufacturer
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Exact model or part number
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Reference information
+      description: Add identifying details or a product-page link. Do not upload copyrighted drawings.
+  - type: dropdown
+    id: possession
+    attributes:
+      label: Do you own the tool?
+      options: ["Yes", "No"]
+    validations:
+      required: true
